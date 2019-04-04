@@ -3,5 +3,6 @@
 | 3/29/2019 | 45 mins | Set up project |
 | 4/3/2019 | 25 mins | Set up git |
 | 4/3/2019 | 3 Hours | Completed Issue 2 |
+| 4/3/2019 | 10 mins | Completed Issue 6 |
 
-**Total time spent:** 1 hour 10 mins
+**Total time spent:** 4 hour 16 mins
