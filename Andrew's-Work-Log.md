@@ -5,5 +5,6 @@
 | 4/3/2019 | 3 hours | Completed Issue 2 |
 | 4/3/2019 | 10 mins | Completed Issue 6 |
 | 4/3/2019 | 2 hours | Completed Issue 15 |
+| 4/3/2019 - 4/7/2019 | 4.5 hours| Completed Issue 14 |
 
-**Total time spent:** 6 hour 16 mins
+**Total time spent:** 10 hour 46 mins
