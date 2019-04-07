@@ -4,7 +4,7 @@
 | 4/3/2019 | 25 mins | Set up git |
 | 4/3/2019 | 3 hours | Completed Issue 2 |
 | 4/3/2019 | 10 mins | Completed Issue 6 |
-| 4/3/2019 | 2 hours | Completed Issue 15 |
-| 4/3/2019 - 4/7/2019 | 4.5 hours| Completed Issue 14 |
+| 4/3/2019 | 2 hours | Completed Issue 15 (Required) |
+| 4/3/2019 - 4/7/2019 | 5.5 hours| Completed Issue 14 (required) |
 
-**Total time spent:** 10 hour 46 mins
+**Total time spent:** 11 hour 46 mins
