@@ -5,6 +5,6 @@
 | 4/5/2019 | 2:44 | Completed issue [#7](https://github.com/makethecontestgreatagain/open-contest/issues/7); started on issue [#9](https://github.com/makethecontestgreatagain/open-contest/issues/9); ran into and fought with VM issues |
 | 4/6/2019 | 5:03 | Completed issue [#9](https://github.com/makethecontestgreatagain/open-contest/issues/9); **all required issues complete** |
 | 4/7/2019 | 2:03 | Completed issue [#5](https://github.com/makethecontestgreatagain/open-contest/issues/5); small bugfixes to main codebase; completed issue [#13](https://github.com/makethecontestgreatagain/open-contest/issues/13) |
-| 4/8/2019 | 0:35 | Bugfixes on master; fix overlooked feature in completed issue [#13](https://github.com/makethecontestgreatagain/open-contest/issues/13) |
+| 4/8/2019 | 0:52 | Bugfixes on master; fix overlooked feature in completed issue [#13](https://github.com/makethecontestgreatagain/open-contest/issues/13) |
 
-**Total time spent:** 13:18
+**Total time spent:** 13:35
