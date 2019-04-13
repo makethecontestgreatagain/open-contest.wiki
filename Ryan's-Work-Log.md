@@ -7,5 +7,7 @@
 | 4/9/2019 | 1 | Finished issue #3; began work on issue #18 |
 | 4/10/2019 | 7 | Finished issue #18; worked extensively on issue #10 (to no avail) and issue #4 |
 | 4/11/2019 | 5 | Finished issue #10; began and finished issue #8; worked on issue #10 some more (also with no success); created branch for issue #19 with beginning steps (database updates, rudimentary HTML changes, and client-side JavaScript updates) |
+| 4/12/2019 | .5 | Began merging features into the master branch |
+| 4/13/2019 | .75 | Finished integrating changes into the master branch |
 
-**Total time spent:** 15.75 hours
+**Total time spent:** 17 hours
