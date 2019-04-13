@@ -7,5 +7,6 @@
 | 4/7/2019 | 2:03 | Completed issue [#5](https://github.com/makethecontestgreatagain/open-contest/issues/5); small bugfixes to main codebase; completed issue [#13](https://github.com/makethecontestgreatagain/open-contest/issues/13) |
 | 4/8/2019 | 0:52 | Bugfixes on master; fix overlooked feature in completed issue [#13](https://github.com/makethecontestgreatagain/open-contest/issues/13) |
 | 4/12/2019 | 1:20 | Began merging branches; fixed a bug with my [#1](https://github.com/makethecontestgreatagain/open-contest/issues/1) ([`bf3e94`](https://github.com/makethecontestgreatagain/open-contest/commit/bf3e94e968985d50faddfff2d3dd2fd8f3c75af1)); enhanced [#2](https://github.com/makethecontestgreatagain/open-contest/issues/2) to use dropdown
+| 4/13/2019 | 0:50 | Finished merging my branches; fixed a bug in [#12](https://github.com/makethecontestgreatagain/open-contest/issues/12) ([`21412c`](https://github.com/makethecontestgreatagain/open-contest/commit/21412cecb6e4a1d28437472b8a13bd98309cf81f))
 
-**Total time spent:** 14:55
+**Total time spent:** 15:45
