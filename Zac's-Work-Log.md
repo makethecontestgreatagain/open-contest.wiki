@@ -11,4 +11,4 @@
 | 4/15/2019 | 0:30 | Testing for bugs before presentation
 | 4/16/2019 | 0:40 | Revert some merges on my issue branches so they only have code related to their particular feature
 
-**Total time spent:** 16:15
+**Total time spent:** 16:55
